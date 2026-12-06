@@ -10,7 +10,7 @@ Estudante de Desenvolvimento de Sistemas, aprendendo e construindo meus primeiro
 
 ### Tecnologias
 
-<img src="https://skillicons.dev/icons?i=python,html,css,js,github,vscode&theme=dark" />
+<img src="https://skillicons.dev/icons?i=python,html,css,js,windows,vscode&theme=dark" />
 
 ### Outras habilidades
 
