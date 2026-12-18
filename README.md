@@ -4,7 +4,7 @@
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=22&duration=2500&pause=1000&color=C9D1D9&center=true&vCenter=true&width=600&lines=print(%22Eu+sou+o+Rafael%22);futuro_dev+%3D+True+;while+True%3A+procrastinar();git+commit+-m+%22agora+vai%22" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=22&duration=2500&pause=1000&color=C9D1D9&center=true&vCenter=true&width=850&lines=print(%22Eu+sou+o+Rafael%22);futuro_dev+%3D+True+;while+True%3A+procrastinar();git+commit+-m+%22feat%3A+adicionei+um+bug+novo+pra+ele+n%C3%A3o+ficar+sozinho%22" />
 
 Estudante de Desenvolvimento de Sistemas, aprendendo e construindo meus primeiros projetos.
 
@@ -16,3 +16,4 @@ Estudante de Desenvolvimento de Sistemas, aprendendo e construindo meus primeiro
 
 `Lógica de programação` · `Hardware e suporte` · `Inteligência artificial` · `Redes de computadores`
 
+</div>
